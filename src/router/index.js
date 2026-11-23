@@ -27,8 +27,8 @@ const router = createRouter({
       path:'/select',
       name:'SelectApplicant',
       component:SelectApplicant
-    }
-  ],
+    },
+    ],
 })
 
 export default router

@@ -1,33 +1,5 @@
 <template>
-  <div class="search-container">
-    <div class="input-wrapper">
-      <input
-        type="text"
-        v-model="searchQuery"
-        @keyup.enter="search"
-        placeholder="Search applicants..."
-        class="search-input"
-      />
-      <button @click="search" class="search-btn" aria-label="Search">
-        <img
-          src="https://media.geeksforgeeks.org/wp-content/uploads/20221210180758/Untitled-design-(28).png"
-          class="icnsrchicn"
-          alt="search-icon"
-        />
-      </button>
-    </div>
-    <div class="items">
-      <ul v-if="filteredItems" class="results-list">
-        <li v-for="item in filteredItems" :key="item.id" class="result-item">
-          {{ item }}
-        </li>
-      </ul>
-
-      <p v-else-if="submittedQuery" class="no-results">
-        No matching applicants found for "{{ submittedQuery }}".
-      </p>
-    </div>
-  </div>
+  
 </template>
 
 <script>
@@ -56,24 +28,7 @@ export default {
       );
     },
   },
-  methods: {
-    async getDetails() {
-      try {
-        const response = await fetch("http://localhost:3000/applicantDetails");
-        if (!response.ok) {
-          throw new Error("HTTP Error Occurred");
-        }
-        this.data = await response.json();
-      } catch (err) {
-        console.error("Unexpected error:", err);
-      }
-    },
-    search() {
-      console.log("Items", typeof this.filteredItems);
-      console.log("Data", this.data);
-      this.submittedQuery = this.searchQuery;
-    },
-  },
+  
   mounted() {
     this.getDetails();
   },
@@ -90,7 +45,7 @@ export default {
   max-width: 400px;
   height: 42px;
   align-items: center;
-  margin-bottom: 500px;
+  margin-bottom: 20px;
 }
 
 .input-wrapper {
