@@ -1,0 +1,86 @@
+{
+  "L1applicantDetails": [
+    {
+      "L1_backend_loanId": "a1382e19d6411a9d",
+      "L1_backend_firstName": "Siva",
+      "L1_backend_lastName": "Sundar",
+      "L1_backend_email": "sivaramachandran@gmail.com",
+      "L1_backend_mobileNumber": 8309940189,
+      "L1_backend_dob": "04/12/2004",
+      "L1_backend_type": "Applicant",
+
+      "L1_backend_installationAddress": [
+        {
+          "L1_backend_street1": "8-11 govt hospital road",
+          "L1_backend_street2": "8-11 govt hospital road",
+          "L1_backend_city": "Kalidindi",
+          "L1_backend_state": "Andhra Pradesh",
+          "L1_backend_pincode": 521344
+        }
+      ],
+      "L1_backend_billingAddress": [
+        {
+          "L1_backend_street1": "8-11 govt hospital road",
+          "L1_backend_street2": "8-11 govt hospital road",
+          "L1_backend_city": "Kalidindi",
+          "L1_backend_state": "Andhra Pradesh",
+          "L1_backend_pincode": 521344
+        }
+      ]
+    },
+    {
+      "L1_backend_loanId": "4635f961d82cab94",
+      "L1_backend_firstName": "Sai",
+      "L1_backend_lastName": "Kishore",
+      "L1_backend_email": "saikishore@gmail.com",
+      "L1_backend_mobileNumber": 8309940289,
+      "L1_backend_dob": "12/10/2004",
+      "L1_backend_type": "Applicant",
+      "L1_backend_installationAddress": [
+        {
+          "L1_backend_street1": "2-3 chintalpudi village",
+          "L1_backend_street2": "2-3 chintalpudi village",
+          "L1_backend_city": "Eluru",
+          "L1_backend_state": "Andhra Pradesh",
+          "L1_backend_pincode": 512131
+        }
+      ],
+      "L1_backend_billingAddress": [
+        {
+          "L1_backend_street1": "2-3 chintalpudi village",
+          "L1_backend_street2": "2-3 chintalpudi village",
+          "L1_backend_city": "Eluru",
+          "L1_backend_state": "Andhra Pradesh",
+          "L1_backend_pincode": 512131
+        }
+      ]
+    },
+    {
+      "L1_backend_loanId": "37016162df3c9c8b",
+      "L1_backend_firstName": "Munvar",
+      "L1_backend_lastName": "Basha",
+      "L1_backend_email": "munvarbasha@gmail.com",
+      "L1_backend_mobileNumber": 9346342290,
+      "L1_backend_dob": "30/06/2003",
+      "L1_backend_type": "Co-Applicant",
+      "L1_backend_installationAddress": [
+        {
+          "L1_backend_street1": "2-21, Ramalayam street, kalidindi",
+          "L1_backend_street2": "2-21, Ramalayam street, kalidindi",
+          "L1_backend_city": "Kalidindi",
+          "L1_backend_state": "Andhra Pradesh",
+          "L1_backend_pincode": 521344
+        }
+      ],
+      "L1_backend_billingAddress": [
+        {
+          "L1_backend_street1": "2-21, Ramalayam street, kalidindi",
+          "L1_backend_street2": "2-21, Ramalayam street, kalidindi",
+          "L1_backend_city": "Kalidindi",
+          "L1_backend_state": "Andhra Pradesh",
+          "L1_backend_pincode": 521344
+        }
+      ]
+    }
+  ]
+}

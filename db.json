@@ -1,0 +1,86 @@
+{
+  "applicantDetails": [
+    {
+      "backend_loanId": "a1382e19d6411a9d",
+      "backend_firstName": "Siva",
+      "backend_lastName": "Sundar",
+      "backend_email": "sivaramachandran@gmail.com",
+      "backend_mobileNumber": 8309940189,
+      "backend_dob": "04/12/2004",
+      "backend_type": "Applicant",
+
+      "backend_installationAddress": [
+        {
+          "backend_street1": "8-11 govt hospital road",
+          "backend_street2": "8-11 govt hospital road",
+          "backend_city": "Kalidindi",
+          "backend_state": "Andhra Pradesh",
+          "backend_pincode": 521344
+        }
+      ],
+      "backend_billingAddress": [
+        {
+          "backend_street1": "8-11 govt hospital road",
+          "backend_street2": "8-11 govt hospital road",
+          "backend_city": "Kalidindi",
+          "backend_state": "Andhra Pradesh",
+          "backend_pincode": 521344
+        }
+      ]
+    },
+    {
+      "backend_loanId": "4635f961d82cab94",
+      "backend_firstName": "Sai",
+      "backend_lastName": "Kishore",
+      "backend_email": "saikishore@gmail.com",
+      "backend_mobileNumber": 8309940289,
+      "backend_dob": "12/10/2004",
+      "backend_type": "Applicant",
+      "backend_installationAddress": [
+        {
+          "backend_street1": "2-3 chintalpudi village",
+          "backend_street2": "2-3 chintalpudi village",
+          "backend_city": "Eluru",
+          "backend_state": "Andhra Pradesh",
+          "backend_pincode": 512131
+        }
+      ],
+      "backend_billingAddress": [
+        {
+          "backend_street1": "2-3 chintalpudi village",
+          "backend_street2": "2-3 chintalpudi village",
+          "backend_city": "Eluru",
+          "backend_state": "Andhra Pradesh",
+          "backend_pincode": 512131
+        }
+      ]
+    },
+    {
+      "backend_loanId": "37016162df3c9c8b",
+      "backend_firstName": "Munvar",
+      "backend_lastName": "Basha",
+      "backend_email": "munvarbasha@gmail.com",
+      "backend_mobileNumber": 9346342290,
+      "backend_dob": "30/06/2003",
+      "backend_type": "Co-Applicant",
+      "backend_installationAddress": [
+        {
+          "backend_street1": "2-21, Ramalayam street, kalidindi",
+          "backend_street2": "2-21, Ramalayam street, kalidindi",
+          "backend_city": "Kalidindi",
+          "backend_state": "Andhra Pradesh",
+          "backend_pincode": 521344
+        }
+      ],
+      "backend_billingAddress": [
+        {
+          "backend_street1": "2-21, Ramalayam street, kalidindi",
+          "backend_street2": "2-21, Ramalayam street, kalidindi",
+          "backend_city": "Kalidindi",
+          "backend_state": "Andhra Pradesh",
+          "backend_pincode": 521344
+        }
+      ]
+    }
+  ]
+}
