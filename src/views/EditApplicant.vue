@@ -277,6 +277,7 @@ export default {
       const data = this.L1_data.find((element) => {
         return element.L1_backend_loanId === item.backend_loanId;
       });
+      console.log("Data:", data);
       const L1path = path.split(".").map((element) => {
         return isNaN(element) ? `L1_${element}` : element;
       });
